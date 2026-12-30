@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111312">
+    <meta name="description" content="Historical and current Clan War League statistics for tracked clans.">
+    <title>CWL Atlas — Clan War League statistics</title>
+    <link rel="stylesheet" href="styles/site.css">
+  </head>
+  <body>
+    <div class="shell">
+      <header class="topbar">
+        <a class="brand" href="#home" aria-label="CWL Atlas home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>CWL<span class="brand-light">.ATLAS</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+        <nav class="navigation" id="primary-nav" aria-label="Main navigation">
+          <a href="#home" data-page-link="home">Home</a>
+          <a href="#leaderboards" data-page-link="leaderboards">Leaderboards</a>
+          <a href="#status" data-page-link="status">Clan Status</a>
+          <a href="#breakdown" data-page-link="breakdown">Breakdown</a>
+          <a href="#performance" data-page-link="performance">Performance</a>
+          <a href="#history" data-page-link="history">Player History</a>
+        </nav>
+      </header>
+
+      <main id="app" aria-live="polite">
+        <div class="loading-state"><span class="spinner" aria-hidden="true"></span> Loading CWL archive…</div>
+      </main>
+
+      <footer class="footer">
+        <span>CLAN WAR LEAGUE ARCHIVE</span>
+        <span>All statistics are calculated from the repository data.</span>
+      </footer>
+    </div>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

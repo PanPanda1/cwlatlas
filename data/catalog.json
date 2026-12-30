@@ -1,0 +1,724 @@
+{
+  "clans": [
+    {
+      "tag": "#22CJ9CRL0",
+      "name": "Krewe Of Acadia",
+      "folder": "22CJ9CRL0",
+      "active": true
+    },
+    {
+      "tag": "#28CV08YP",
+      "name": "东京有点热",
+      "folder": "28CV08YP",
+      "active": false
+    },
+    {
+      "tag": "#2GYUYRQPG",
+      "name": "peak titans",
+      "folder": "2GYUYRQPG",
+      "active": true
+    },
+    {
+      "tag": "#2J2Y8Q98V",
+      "name": "Peak Bloom",
+      "folder": "2J2Y8Q98V",
+      "active": false
+    },
+    {
+      "tag": "#2JC9J2PL2",
+      "name": "Peak Valkyrie",
+      "folder": "2JC9J2PL2",
+      "active": false
+    },
+    {
+      "tag": "#2JPR2UPR2",
+      "name": "Pantheon",
+      "folder": "2JPR2UPR2",
+      "active": false
+    },
+    {
+      "tag": "#2L99PVR8C",
+      "name": "peak focus",
+      "folder": "2L99PVR8C",
+      "active": false
+    },
+    {
+      "tag": "#2LJRLQU8R",
+      "name": "Left Divide",
+      "folder": "2LJRLQU8R",
+      "active": false
+    },
+    {
+      "tag": "#2LJVPQJRQ",
+      "name": "Misfit Clashers",
+      "folder": "2LJVPQJRQ",
+      "active": false
+    },
+    {
+      "tag": "#2LLPPVPUC",
+      "name": "peak vengeance",
+      "folder": "2LLPPVPUC",
+      "active": false
+    },
+    {
+      "tag": "#2LQYLVQ82",
+      "name": "PineappleSxpres",
+      "folder": "2LQYLVQ82",
+      "active": true
+    },
+    {
+      "tag": "#2LVC0UYVU",
+      "name": "3Star Monsters",
+      "folder": "2LVC0UYVU",
+      "active": false
+    },
+    {
+      "tag": "#2PLPJUYPQ",
+      "name": "The Nighthawks",
+      "folder": "2PLPJUYPQ",
+      "active": true
+    },
+    {
+      "tag": "#2Q822P8UY",
+      "name": "peak power",
+      "folder": "2Q822P8UY",
+      "active": false
+    },
+    {
+      "tag": "#2Q98PCGVL",
+      "name": "peak instinct",
+      "folder": "2Q98PCGVL",
+      "active": false
+    },
+    {
+      "tag": "#2Q9C90V8U",
+      "name": "peak fiction",
+      "folder": "2Q9C90V8U",
+      "active": false
+    },
+    {
+      "tag": "#2QPLJ8JVY",
+      "name": "peak mini",
+      "folder": "2QPLJ8JVY",
+      "active": false
+    },
+    {
+      "tag": "#2QQV0CCPJ",
+      "name": "THE END",
+      "folder": "2QQV0CCPJ",
+      "active": false
+    },
+    {
+      "tag": "#2RPGYVQV8",
+      "name": "Ra's Hideaway",
+      "folder": "2RPGYVQV8",
+      "active": true
+    },
+    {
+      "tag": "#2YRPL0PQ0",
+      "name": "KreweOfVoodoo",
+      "folder": "2YRPL0PQ0",
+      "active": true
+    },
+    {
+      "tag": "#2YVP0YPG8",
+      "name": "peak feeder",
+      "folder": "2YVP0YPG8",
+      "active": false
+    },
+    {
+      "tag": "#8CUCUQ2L",
+      "name": "KreweOfSinners",
+      "folder": "8CUCUQ2L",
+      "active": true
+    },
+    {
+      "tag": "#8J8YCGUJ",
+      "name": "Danger King",
+      "folder": "8J8YCGUJ",
+      "active": false
+    },
+    {
+      "tag": "#8L0UGYYL",
+      "name": "OTTOMAN",
+      "folder": "8L0UGYYL",
+      "active": false
+    },
+    {
+      "tag": "#8Y9Y0002",
+      "name": "DRAGON FLY",
+      "folder": "8Y9Y0002",
+      "active": false
+    },
+    {
+      "tag": "#GGRY80R0",
+      "name": "KreweOfHydra",
+      "folder": "GGRY80R0",
+      "active": true
+    },
+    {
+      "tag": "#LP8RJGGC",
+      "name": "Krewe Fatale",
+      "folder": "LP8RJGGC",
+      "active": false
+    },
+    {
+      "tag": "#PGVPLRQL",
+      "name": "NUMBER ONE",
+      "folder": "PGVPLRQL",
+      "active": false
+    },
+    {
+      "tag": "#Y880CVR0",
+      "name": "KreweOfChaos",
+      "folder": "Y880CVR0",
+      "active": true
+    }
+  ],
+  "seasons": [
+    {
+      "id": "24-12",
+      "label": "Dec '24",
+      "folder": "24-12 - Dec '24",
+      "clans": [
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2L99PVR8C",
+        "2LJRLQU8R",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2Q98PCGVL",
+        "2Q9C90V8U",
+        "2QPLJ8JVY",
+        "2YVP0YPG8",
+        "8L0UGYYL",
+        "8Y9Y0002"
+      ]
+    },
+    {
+      "id": "25-01",
+      "label": "Jan '25",
+      "folder": "25-01 - Jan '25",
+      "clans": [
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2L99PVR8C",
+        "2LJRLQU8R",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2Q98PCGVL",
+        "2Q9C90V8U",
+        "2QPLJ8JVY",
+        "2YVP0YPG8",
+        "8L0UGYYL",
+        "8Y9Y0002"
+      ]
+    },
+    {
+      "id": "25-02",
+      "label": "Feb '25",
+      "folder": "25-02 - Feb '25",
+      "clans": [
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2JPR2UPR2",
+        "2L99PVR8C",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2Q9C90V8U",
+        "2QPLJ8JVY",
+        "2YVP0YPG8",
+        "8J8YCGUJ",
+        "8L0UGYYL",
+        "8Y9Y0002"
+      ]
+    },
+    {
+      "id": "25-03",
+      "label": "Mar '25",
+      "folder": "25-03 - Mar '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2L99PVR8C",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LQYLVQ82",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2Q9C90V8U",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "LP8RJGGC",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-04",
+      "label": "Apr '25",
+      "folder": "25-04 - Apr '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2L99PVR8C",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LQYLVQ82",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2Q98PCGVL",
+        "2Q9C90V8U",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "LP8RJGGC",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-06",
+      "label": "Jun '25",
+      "folder": "25-06 - Jun '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2L99PVR8C",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LQYLVQ82",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-07",
+      "label": "Jul '25",
+      "folder": "25-07 - Jul '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2L99PVR8C",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2QQV0CCPJ",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-08",
+      "label": "Aug '25",
+      "folder": "25-08 - Aug '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2L99PVR8C",
+        "2LJVPQJRQ",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2QQV0CCPJ",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-09",
+      "label": "Sep '25",
+      "folder": "25-09 - Sep '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2QQV0CCPJ",
+        "2YRPL0PQ0",
+        "2YVP0YPG8",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-10",
+      "label": "Oct '25",
+      "folder": "25-10 - Oct '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2QQV0CCPJ",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-11",
+      "label": "Nov '25",
+      "folder": "25-11 - Nov '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2JPR2UPR2",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "25-12",
+      "label": "Dec '25",
+      "folder": "25-12 - Dec '25",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2JC9J2PL2",
+        "2LLPPVPUC",
+        "2LVC0UYVU",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "PGVPLRQL",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-01",
+      "label": "Jan '26",
+      "folder": "26-01 - Jan '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2J2Y8Q98V",
+        "2LLPPVPUC",
+        "2PLPJUYPQ",
+        "2Q822P8UY",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0"
+      ]
+    },
+    {
+      "id": "26-02",
+      "label": "Feb '26",
+      "folder": "26-02 - Feb '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LJVPQJRQ",
+        "2LLPPVPUC",
+        "2PLPJUYPQ",
+        "2Q98PCGVL",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0"
+      ]
+    },
+    {
+      "id": "26-03",
+      "label": "Mar '26",
+      "folder": "26-03 - Mar '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LJVPQJRQ",
+        "2PLPJUYPQ",
+        "2Q98PCGVL",
+        "2QPLJ8JVY",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-04",
+      "label": "Apr '26",
+      "folder": "26-04 - Apr '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LJVPQJRQ",
+        "2PLPJUYPQ",
+        "2Q98PCGVL",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-05",
+      "label": "May '26",
+      "folder": "26-05 - May '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LJVPQJRQ",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-06",
+      "label": "Jun '26",
+      "folder": "26-06 - Jun '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-06-mid",
+      "label": "Jun Mid '26",
+      "folder": "26-06 - Jun Mid '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "8CUCUQ2L",
+        "8Y9Y0002",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-07",
+      "label": "Jul '26",
+      "folder": "26-07 - Jul '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "8Y9Y0002",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-08",
+      "label": "Aug '26",
+      "folder": "26-08 - Aug '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "GGRY80R0"
+      ]
+    },
+    {
+      "id": "26-09",
+      "label": "Sep '26",
+      "folder": "26-09 - Sep '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "GGRY80R0"
+      ]
+    },
+    {
+      "id": "26-10",
+      "label": "Oct '26",
+      "folder": "26-10 - Oct '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-11",
+      "label": "Nov '26",
+      "folder": "26-11 - Nov '26",
+      "clans": [
+        "22CJ9CRL0",
+        "28CV08YP",
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2QPLJ8JVY",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "8L0UGYYL",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    },
+    {
+      "id": "26-12",
+      "label": "Dec '26",
+      "folder": "26-12 - Dec '26",
+      "clans": [
+        "2GYUYRQPG",
+        "2LQYLVQ82",
+        "2PLPJUYPQ",
+        "2RPGYVQV8",
+        "2YRPL0PQ0",
+        "8CUCUQ2L",
+        "GGRY80R0",
+        "Y880CVR0"
+      ]
+    }
+  ]
+}
